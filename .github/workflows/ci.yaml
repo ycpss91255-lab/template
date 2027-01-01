@@ -14,7 +14,7 @@ on:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: x86-cpu-1
     container:
       image: ghcr.io/ycpss91255-lab/test-tools:latest
     steps:
